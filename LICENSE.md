@@ -1,4 +1,4 @@
-# 
+# best CCleaner PC版 脚本 是最佳 CCleaner PC版 脚本，集成 文件搜索 和 文件锁定。安全、可靠、优化，性能最大化。
 
 
 
